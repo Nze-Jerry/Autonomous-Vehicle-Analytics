@@ -1,0 +1,1 @@
+CREATE TABLE trips (trip_id VARCHAR(20) PRIMARY KEY, service_date DATE NOT NULL, zone VARCHAR(30) NOT NULL, scenario VARCHAR(30) NOT NULL, distance_km DECIMAL(8,1) NOT NULL, duration_min DECIMAL(8,1) NOT NULL, completed INTEGER NOT NULL, remote_assists INTEGER NOT NULL);
