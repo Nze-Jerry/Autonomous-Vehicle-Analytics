@@ -1,33 +1,47 @@
-# Autonomous Vehicle Operations Analytics — Synthetic Case Study
+# Autonomous Vehicle Remote Operations & Road Testing
 
-**Operational analytics | MySQL | Excel / Power BI dashboard specification**
+**Jerry Patrick | Autonomous Vehicle Remote Operator | Road Testing & Operations Specialist**
 
-This independent simulation explores how trip completion and remote-assistance event rates could be monitored. The dataset contains 240 fictional trips across 30 dates and three invented service zones. It is not company data, telemetry, safety evidence or a report on any actual autonomous vehicle fleet.
+Abu Dhabi, United Arab Emirates
 
-## Sample results
-| Metric | Synthetic result |
-| --- | ---: |
-| Trips | 240 |
-| Completed trips | 223 |
-| Completion rate | 92.92% |
-| Recorded distance | 3204.3 km |
-| Remote-assistance events | 51 |
-| Events per 100 km | 1.59 |
+## Professional overview
 
-## Explore the project
-- [Synthetic trip dataset](data/synthetic_trips.csv)
-- [Table schema](sql/schema.sql) and [analytical SQL](sql/analysis.sql)
-- [Computed reference results](analysis/reference-results.md)
-- [Dashboard specification and KPI definitions](docs/dashboard-spec.md)
+I work in autonomous vehicle operations, with hands-on experience supporting remote vehicle operations, highway and urban road testing, fleet monitoring and safe operational readiness. My focus is practical vehicle operations: observing autonomous driving behaviour, identifying operational issues, following approved safety procedures and communicating observations to engineering and operations teams.
 
-## Business questions
-Compare completion and assistance rates across scenario categories and zones, identify where additional investigation may be useful, and monitor changes over time. Compare rates rather than event counts alone; different zones may have different exposure.
+## Core operational experience
 
-## Reproduce
-In a new MySQL 8 test database, run the schema, import the CSV into `trips` with the header excluded and the listed column order, then execute `analysis.sql`. The SELECT queries were checked against the included dataset using SQLite-compatible syntax; MySQL and Power BI execution are not yet tested.
+| Area | Practical responsibilities |
+| --- | --- |
+| Remote vehicle operations | Remote cockpit monitoring, vehicle status awareness and intervention support within authorised procedures |
+| Highway and urban road testing | Supporting structured road tests, observing vehicle behaviour and documenting abnormalities |
+| PUDO operations | Pickup and drop-off point creation, testing, validation and team coordination |
+| Vehicle rescue and recovery | Mobile and station-based rescue support, vehicle recovery and operational coordination |
+| Mapping and calibration support | Supporting mapping readiness checks and sensor calibration activities |
+| Safety and incident reporting | Identifying potential safety concerns and communicating clear observations to relevant teams |
+| Demonstrations and readiness | Supporting autonomous vehicle demonstrations, operational readiness and system testing |
 
-## Scope
-All data and labels are generated. Assistance likelihoods differ by invented scenario by design, so any observed patterns are simulation artefacts. Remote assistance is not equivalent to a safety incident; these metrics cannot establish safety performance. No employer records, maps, routes or private operating procedures are included. The dashboard specification is a build plan, not an existing PBIX file.
+## Road-testing experience
 
-**Jerry Patrick | Data Analyst & Autonomous Vehicle Operations Specialist**
-[GitHub portfolio](https://github.com/Nze-Jerry)
+My testing experience includes observing autonomous driving behaviour in highway and urban environments, including traffic signals, lane changes, pedestrian crossings, roundabouts and road layout changes. I document unexpected behaviour and communicate relevant observations to the appropriate teams, following authorised procedures.
+
+## Remote operations and team coordination
+
+My operational work includes remote cockpit monitoring, PUDO testing and creation, vehicle rescue support and coordination with colleagues. I have also supported PUDO team leadership and mapping-related assignments.
+
+## Professional strengths
+
+- Safety awareness and adherence to approved operating procedures
+- Clear operational communication and incident reporting
+- Attention to vehicle behaviour and road conditions
+- Team coordination and responsibility during testing
+- Adaptability across highway and urban operational environments
+
+## Scope and confidentiality
+
+This portfolio describes my own reported professional responsibilities at a high level. It contains no actual employer telemetry, vehicle identifiers, internal screenshots, private maps, operational logs, proprietary systems or confidential procedures. It does not claim that I work as an autonomous vehicle data analyst, software engineer or safety certification specialist.
+
+An earlier AI-assisted synthetic analytics exercise has been retained separately in [the archive](archive/synthetic-case-study/README.md) for preservation only. It is not evidence of my operational experience or actual fleet performance.
+
+**Jerry Patrick — Autonomous Vehicle Remote Operator & Road Testing Specialist**
+
+[Professional GitHub portfolio](https://github.com/Nze-Jerry)

@@ -1,3 +1,5 @@
 # Portfolio provenance
 
-This starter package was prepared with AI assistance for Jerry Patrick's portfolio. Where included, datasets, images, labels and results are synthetic and explicitly identified as such. Product information is limited to the previously approved public-facing positioning and official links. No employer data or proprietary source code is included. Review and customise the materials before presenting them as personal work. No claim of independently completed dashboard development, CVAT labeling, real client results or production validation is made.
+The primary README is a professional experience summary based on Jerry Patrick's account of his own autonomous vehicle remote operations, road testing and related responsibilities. It is not an employer-issued certification, independently verified employment record, fleet performance analysis or disclosure of proprietary procedures.
+
+The earlier synthetic analytics exercise is preserved in the archive with its original README, data, SQL, reference results and provenance. It is an AI-assisted fictional example, not actual professional operations evidence. No employer data is included.
